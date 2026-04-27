@@ -1,0 +1,25 @@
+{
+  "name": "node_checkpoiny",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RaedFrigaa/node_advanced_checkpoint.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RaedFrigaa/node_advanced_checkpoint/issues"
+  },
+  "homepage": "https://github.com/RaedFrigaa/node_advanced_checkpoint#readme",
+  "dependencies": {
+    "generate-password": "^1.7.1",
+    "nodemailer": "^8.0.7"
+  }
+}
